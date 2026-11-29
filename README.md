@@ -14,11 +14,10 @@ site pages and each operator's own price page. Where an operator publishes only 
 means the operator doesn't publish one. Always check the charger or app before plugging in.
 
 <!-- TABLE:START -->
-_Last checked: 2026-11-29. 57 sites._
+_Last checked: 2026-11-29. 56 sites._
 
 | Site | Postcode | Price (p/kWh) | Operator | Speed | How to pay | Notes |
 |---|---|---|---|---|---|---|
-| The AA Cheadle | SK8 2BP | 0p | ChargePoint | Fast | ChargePoint app | Zapmap: free to use |
 | Brook Street Car Park | SK11 7AW | 42p | Qwello | Fast | Web pay | Zapmap PAYG 42p/kWh plus £1.20/hour |
 | Churchill Way Car Park | SK11 6AY | 42p | Qwello | Fast | Web pay | Zapmap PAYG 42p/kWh plus £1.20/hour |
 | The Carrs Car Park | SK9 4AA | 42p | Qwello | Fast | Web pay | Zapmap PAYG 42p/kWh plus £1.20/hour |
