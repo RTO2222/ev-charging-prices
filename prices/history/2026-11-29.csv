@@ -1,0 +1,58 @@
+site,postcode,price_p_per_kwh,operator,speed,how_to_pay,price_notes,address,checked
+The AA Cheadle,SK8 2BP,0,ChargePoint,Fast,ChargePoint app,Zapmap: free to use,"41-43 Old Road, Cheadle",2026-11-29
+Brook Street Car Park,SK11 7AW,42,Qwello,Fast,Web pay,Zapmap PAYG 42p/kWh plus £1.20/hour,"Brook Street, Macclesfield",2026-11-29
+Churchill Way Car Park,SK11 6AY,42,Qwello,Fast,Web pay,Zapmap PAYG 42p/kWh plus £1.20/hour,"Churchill Way, Macclesfield",2026-11-29
+The Carrs Car Park,SK9 4AA,42,Qwello,Fast,Web pay,Zapmap PAYG 42p/kWh plus £1.20/hour,"The Carrs, Wilmslow",2026-11-29
+Whalley Hayes Car Park,SK10 1BS,42,Qwello,Fast,Web pay,Zapmap PAYG 42p/kWh plus £1.20/hour,"Whalley Hayes, Macclesfield",2026-11-29
+Tesco Extra Wilmslow Handforth,SK9 3PA,44,Pod Point (Tesco),Fast 7kW,Pod Point app (free account),Tesco 7kW rate; Zapmap says check app,"Kiln Croft Lane, Handforth",2026-11-29
+Tesco Superstore Macclesfield,SK10 2AB,44,Pod Point (Tesco),Fast 7kW,Pod Point app (free account),Tesco 7kW rate,"Hibel Road, Macclesfield",2026-11-29
+"Mereside Multi-Storey, Alderley Park",SK10 4TG,45,Pod Point,Fast,Pod Point app,Open Charge Map (may be out of date),"Alderley Park, Congleton Road",2026-11-29
+Quarry Bank (National Trust),SK9 4LA,48,RAW Charging,Fast / rapid,Web pay / contactless,Zapmap PAYG 48p and 60p (two tariffs),"Quarry Bank, Styal",2026-11-29
+Pure Offices Brooks Drive,SK8 3TD,50,Evolt,Fast,Web pay,Zapmap PAYG 50p,"Brooks Drive, Cheadle Royal",2026-11-29
+The Tytherington Club,SK10 2JP,54,Roam / EVC,Fast,Web pay,Zapmap PAYG 54p (25 Nov),"90 Dorchester Way, Tytherington",2026-11-29
+Hollin House Hotel,SK10 5BG,55,Pair Recharge,Fast,App,Zapmap (20 Nov),"Jackson Lane, Bollington",2026-11-29
+Macclesfield Leisure Centre,SK10 4AF,55,GeniePoint,Fast,Contactless / web pay,Zapmap PAYG 55p (28 Nov),Macclesfield,2026-11-29
+Shrigley Hall Hotel & Spa,SK10 5SB,55,Pair Recharge,Fast,App,Zapmap (22 Nov),Pott Shrigley,2026-11-29
+Lady Barn House School,SK8 1JE,57,Tap Electric,Fast,Tap Electric app / web pay,Zapmap PAYG 57p,Cheadle,2026-11-29
+Positive Energy - DoubleTree Manchester Airport,M90 4HL,57,Positive Energy,Fast 11kW,App / web pay,Open Charge Map (may be out of date),"Outwood Road, Ringway",2026-11-29
+National Trust Alderley Edge,SK10 4UB,58,RAW Charging,Fast / rapid,Web pay / contactless,Zapmap PAYG 58p and 72p (two tariffs),Alderley Edge,2026-11-29
+Lidl Hempshaw Lane,SK1 4LG,62,Lidl,Rapid 50kW,Web pay / contactless,Lidl network rate as at Wilmslow (Lidl Plus app 59p),"Hempshaw Lane, Stockport",2026-11-29
+Lidl Wilmslow,SK9 2TA,62,Lidl,Rapid 50kW + 7kW,Web pay / contactless,Zapmap PAYG 62p (Zap-Pay 74p). Lidl Plus app 59p,"Dean Row Road, Wilmslow",2026-11-29
+Caroline Street,SK3 9DJ,65,Be.EV,Fast,Be.EV app / web pay,"Be.EV fast 25-65p, varies by site; max shown","Caroline Street, Edgeley",2026-11-29
+Cheadle Royal Business Park,SK8 3GY,65,Be.EV,Fast 7kW,Be.EV app / web pay,"Be.EV fast 25-65p, varies by site; max shown","Royal Crescent, Cheadle",2026-11-29
+Churchgate Car Park,SK1 1YG,65,Be.EV,Fast 7kW,Be.EV app / web pay,"Be.EV fast 25-65p, varies by site; max shown","Churchgate, Stockport",2026-11-29
+Greenpark Road,M22 4DN,65,Be.EV (ex-GMEV),Fast 7kW,Be.EV app / web pay,Former GMEV site; Be.EV fast max shown,"Greenpark Road, Northenden",2026-11-29
+Heaton Lane Multi Storey,SK4 1AQ,65,Be.EV,Fast 7kW,Be.EV app / web pay,"Be.EV fast 25-65p, varies by site; max shown","Heaton Lane, Stockport",2026-11-29
+Meadway West Car Park,SK7 1JZ,65,Be.EV,Fast 7kW,Be.EV app / web pay,"Be.EV fast 25-65p, varies by site; max shown","Meadway, Bramhall",2026-11-29
+Mellor Road Car Park,SK8 5AU,65,Be.EV,Fast,Be.EV app / web pay,"Be.EV fast 25-65p, varies by site; max shown","Mellor Road, Cheadle Hulme",2026-11-29
+Simonsway,M22 5RX,65,Be.EV (ex-GMEV),Fast 7kW,Be.EV app / web pay,Former GMEV site; Be.EV fast max shown,"Simonsway, Wythenshawe",2026-11-29
+St Petersgate,SK1 1HL,65,Be.EV,Fast 7kW,Be.EV app / web pay,"Be.EV fast 25-65p, varies by site; max shown","St Petersgate, Stockport",2026-11-29
+Woods Lane Car Park,SK8 7JU,65,Be.EV,Fast,Be.EV app / web pay,"Be.EV fast 25-65p, varies by site; max shown","Church Road, Cheadle Hulme",2026-11-29
+Wythenshawe Forum,M22 5RX,65,Be.EV (ex-GMEV),Fast 7kW,Be.EV app / web pay,Former Charge Your Car/GMEV site; Be.EV fast max shown,"Forum Square, Wythenshawe",2026-11-29
+Stockport Exchange,SK1 3BP,67,PLUG Charging,Fast,Web pay,Zapmap PAYG 67p,"Upper Brook Street, Stockport",2026-11-29
+West Way Nissan Stockport,SK1 4AA,68,Nissan dealer,Fast,-,Zapmap (Jun 2026),"Spring Gardens, Stockport",2026-11-29
+Brocklehurst Arms,SK10 2HA,75,Evyve,Rapid,Contactless or Evyve app,Evyve network rapid rate; Zapmap says check app,"40 Manchester Road, Macclesfield",2026-11-29
+Bulls Head Handforth,SK9 3EW,75,Evyve,Rapid,Contactless or Evyve app,Evyve network rapid rate; Zapmap says check app,"30 Wilmslow Road, Handforth",2026-11-29
+Bulls Head Hazel Grove,SK7 4PS,75,Evyve,Rapid,Contactless or Evyve app,Evyve network rapid rate; Zapmap says check app,"341 London Road, Hazel Grove",2026-11-29
+De Trafford Arms,SK9 7AA,75,Evyve,Rapid,Contactless or Evyve app,Evyve network rapid rate; Zapmap says check app,"Congleton Road, Alderley Edge",2026-11-29
+AG Wilmslow Ltd,SK9 3LF,79,Project EV,Slow,Project EV app or RFID,Zapmap (7 Oct),"180 Wilmslow Road, Handforth",2026-11-29
+MFG Civic Centre,M22 5RG,79,MFG EV Power,Ultra-rapid 150kW,Contactless,MFG contactless 79p (59p in MFG app),"Rowlands Way, Wythenshawe",2026-11-29
+Massie Street Car Park,SK8 1BW,79,Be.EV,Rapid 50kW + 7kW,Contactless or Be.EV app,"Be.EV rapid 59-79p, varies by site; max shown","Massie Street, Cheadle",2026-11-29
+New Bridge Lane,SK1 2NR,79,Be.EV,Rapid 43kW+,Contactless or Be.EV app,"Be.EV rapid 59-79p, varies by site; max shown","3 New Bridge Lane, Stockport",2026-11-29
+M&S Handforth,SK9 3PB,85,BP Pulse,Ultra-rapid 150kW + rapid,Contactless,"bp pulse contactless: 85p ultra-rapid, 79p rapid (bp pricing page). Zapmap lists 89p/85p for this site","Coppice Way, Handforth",2026-11-29
+Stanley Green Retail Park,SK8 6PT,85,Gridserve,Rapid,Contactless,Zapmap (24 Nov),"Stanley Green, Cheadle Hulme",2026-11-29
+Sainsbury's / South Drive Car Park,SK9 1NW,89,Osprey,Rapid 50kW,Contactless,Zapmap PAYG 89p (24 Nov),"South Drive, Wilmslow",2026-11-29
+Shell Tytherington,SK10 2JP,89,Shell Recharge,Rapid,Contactless,Zapmap (25 Nov),"Manchester Road, Tytherington",2026-11-29
+The Wilmslow Lodge,SK9 1PA,89,Be.EV,Ultra-rapid,Contactless or Be.EV app,"Be.EV ultra-rapid 59-89p, varies by site; max shown","69-71 Alderley Road, Wilmslow",2026-11-29
+Co-op Heald Green,SK8 3QD,92,InstaVolt,Rapid,Contactless,Zapmap PAYG 92p (19 Nov),"238 Finney Lane, Heald Green",2026-11-29
+McDonald's Stockport,SK1 3SS,92,InstaVolt,Rapid 120kW,Contactless,InstaVolt contactless 92p,"Station Road, Stockport",2026-11-29
+Alderley Park Multi-Storey,SK10 4TG,,Pod Point,Fast,Pod Point app,Price not published; check app,"Alderley Park, Congleton Road",2026-11-29
+Best Western Plus Pinewood,SK9 3LF,,Zero Carbon World,Fast 7kW,Hotel guests,"Destination charger, usually free for guests; ask hotel","Wilmslow Road, Handforth",2026-11-29
+BizSpace Cheadle Place,SK8 2JX,,Roam / EVC,Fast 22kW,-,Price not published,"Stockport Road, Cheadle",2026-11-29
+Handforth Dean Retail Park,SK9 3RW,,Pod Point,Fast 7kW,Pod Point app,Price not published; check app,"Hall Road, Handforth",2026-11-29
+Hazel Grove Park and Ride,SK7 6AD,,Unknown,Fast,-,Old Open Charge Map record says free with bus ride; unverified,"Macclesfield Road, Hazel Grove",2026-11-29
+"MIOC, Styal Road",M22 5WB,,Unknown,Fast 22kW,-,Price not published,"Styal Road, Wythenshawe",2026-11-29
+Pool Bank Car Park,SK10 5PW,,Connected Kerb,Slow,Connected Kerb app,Price not published; check app,"Pool Bank, Bollington",2026-11-29
+SureStore Self Storage Wilmslow,SK9 1NT,,Pod Point,Fast 7kW,Pod Point app,Price not published; check app,"2 Teejay Court, Wilmslow",2026-11-29
+The Alexandra Hospital,SK8 2PX,,Other,Fast,-,Price not published,"Mill Lane, Cheadle",2026-11-29
+West Park Macclesfield,SK10 3BJ,,GeniePoint,Fast,GeniePoint app / web pay,Price not published; GeniePoint fast at Macclesfield Leisure is 55p,Macclesfield,2026-11-29
