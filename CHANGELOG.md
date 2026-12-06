@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-06 (weekly price check)
+- Stanley Green Retail Park: 82 -> 85
+- McDonald's Stockport: 89 -> 92
+- Co-op Heald Green: 89 -> 92
+- Not re-checked (no current published price found; last price kept): Tesco Extra Wilmslow Handforth, Pure Offices Brooks Drive, Bulls Head Hazel Grove, Brocklehurst Arms, Bulls Head Handforth, De Trafford Arms.
+
 ## 2026-11-29 (weekly price check)
 - Mereside Multi-Storey, Alderley Park: 45 -> 46
 - Meadway West Car Park: 65 -> 59
