@@ -37,18 +37,18 @@ _Last checked: 2026-12-13. 56 sites._
 | Lady Barn House School | SK8 1JE | 57p | Tap Electric | Fast | Tap Electric app / web pay | Zapmap PAYG 57p |
 | Positive Energy - DoubleTree Manchester Airport | M90 4HL | 57p | Positive Energy | Fast 11kW | App / web pay | Zapmap 57p (network now shown as Pozitive Charge) |
 | National Trust Alderley Edge | SK10 4UB | 58p | RAW Charging | Fast / rapid | Web pay / contactless | Zapmap PAYG 58p and 72p (two tariffs) |
-| Caroline Street | SK3 9DJ | 59p | Be.EV | Fast | Be.EV app / web pay | Be.EV fast 25-59p, varies by site; max shown. Zapmap now lists 150kW chargers here (Be.EV ultra-rapid up to 91p); not re-checked 2026-12-13 |
-| Cheadle Royal Business Park | SK8 3GY | 59p | Be.EV | Fast 7kW | Be.EV app / web pay | Be.EV fast 25-59p, varies by site; max shown; not re-checked 2026-12-13 |
-| Churchgate Car Park | SK1 1YG | 59p | Be.EV | Fast 7kW | Be.EV app / web pay | Be.EV fast 25-59p, varies by site; max shown; not re-checked 2026-12-13 |
-| Greenpark Road | M22 4DN | 59p | Be.EV (ex-GMEV) | Fast 7kW | Be.EV app / web pay | Former GMEV site; Be.EV fast max shown; not re-checked 2026-12-13 |
-| Heaton Lane Multi Storey | SK4 1AQ | 59p | Be.EV | Fast 7kW | Be.EV app / web pay | Be.EV fast 25-59p, varies by site; max shown; not re-checked 2026-12-13 |
-| Meadway West Car Park | SK7 1JZ | 59p | Be.EV | Fast 7kW | Be.EV app / web pay | Be.EV fast 25-59p, varies by site; max shown; not re-checked 2026-12-13 |
-| Mellor Road Car Park | SK8 5AU | 59p | Be.EV | Fast | Be.EV app / web pay | Be.EV fast 25-59p, varies by site; max shown. Zapmap now lists 150kW chargers here (Be.EV ultra-rapid up to 91p); not re-checked 2026-12-13 |
-| Simonsway | M22 5RX | 59p | Be.EV (ex-GMEV) | Fast 7kW | Be.EV app / web pay | Former GMEV site; Be.EV fast max shown; not re-checked 2026-12-13 |
-| St Petersgate | SK1 1HL | 59p | Be.EV | Fast 7kW | Be.EV app / web pay | Be.EV fast 25-59p, varies by site; max shown; not re-checked 2026-12-13 |
-| Woods Lane Car Park | SK8 7JU | 59p | Be.EV | Fast | Be.EV app / web pay | Be.EV fast 25-59p, varies by site; max shown. Zapmap now lists 150kW+ chargers here (Be.EV ultra-rapid up to 91p); not re-checked 2026-12-13 |
-| Wythenshawe Forum | M22 5RX | 59p | Be.EV (ex-GMEV) | Fast 7kW | Be.EV app / web pay | Former Charge Your Car/GMEV site; Be.EV fast max shown; not re-checked 2026-12-13 |
-| Lidl Hempshaw Lane | SK1 4LG | 62p | Lidl | Rapid 50kW | Web pay / contactless | Zapmap PAYG 62p (Zap-Pay 74p); not re-checked 2026-12-13 |
+| Caroline Street | SK3 9DJ | 59p | Be.EV | Fast | Be.EV app / web pay | Be.EV fast 25-59p, varies by site; max shown. Zapmap now lists 150kW chargers here (Be.EV ultra-rapid up to 91p) |
+| Cheadle Royal Business Park | SK8 3GY | 59p | Be.EV | Fast 7kW | Be.EV app / web pay | Be.EV fast 25-59p, varies by site; max shown |
+| Churchgate Car Park | SK1 1YG | 59p | Be.EV | Fast 7kW | Be.EV app / web pay | Be.EV fast 25-59p, varies by site; max shown |
+| Greenpark Road | M22 4DN | 59p | Be.EV (ex-GMEV) | Fast 7kW | Be.EV app / web pay | Former GMEV site; Be.EV fast max shown |
+| Heaton Lane Multi Storey | SK4 1AQ | 59p | Be.EV | Fast 7kW | Be.EV app / web pay | Be.EV fast 25-59p, varies by site; max shown |
+| Meadway West Car Park | SK7 1JZ | 59p | Be.EV | Fast 7kW | Be.EV app / web pay | Be.EV fast 25-59p, varies by site; max shown |
+| Mellor Road Car Park | SK8 5AU | 59p | Be.EV | Fast | Be.EV app / web pay | Be.EV fast 25-59p, varies by site; max shown. Zapmap now lists 150kW chargers here (Be.EV ultra-rapid up to 91p) |
+| Simonsway | M22 5RX | 59p | Be.EV (ex-GMEV) | Fast 7kW | Be.EV app / web pay | Former GMEV site; Be.EV fast max shown |
+| St Petersgate | SK1 1HL | 59p | Be.EV | Fast 7kW | Be.EV app / web pay | Be.EV fast 25-59p, varies by site; max shown |
+| Woods Lane Car Park | SK8 7JU | 59p | Be.EV | Fast | Be.EV app / web pay | Be.EV fast 25-59p, varies by site; max shown. Zapmap now lists 150kW+ chargers here (Be.EV ultra-rapid up to 91p) |
+| Wythenshawe Forum | M22 5RX | 59p | Be.EV (ex-GMEV) | Fast 7kW | Be.EV app / web pay | Former Charge Your Car/GMEV site; Be.EV fast max shown |
+| Lidl Hempshaw Lane | SK1 4LG | 62p | Lidl | Rapid 50kW | Web pay / contactless | Zapmap PAYG 62p (Zap-Pay 74p) |
 | Lidl Wilmslow | SK9 2TA | 62p | Lidl | Rapid 50kW + 7kW | Web pay / contactless | Zapmap PAYG 62p (Zap-Pay 74p). Lidl's own page: contactless/web 74p, Lidl Plus app 59p |
 | Stockport Exchange | SK1 3BP | 67p | PLUG Charging | Fast | Web pay | Zapmap PAYG 67p |
 | West Way Nissan Stockport | SK1 4AA | 68p | Nissan dealer | Fast | - | Zapmap 68p; an older (2024) E.ON Drive listing shows 48p |
@@ -56,15 +56,15 @@ _Last checked: 2026-12-13. 56 sites._
 | Bulls Head Hazel Grove | SK7 4PS | 75p | Evyve | Rapid | Contactless or Evyve app | Zapmap 75p (older listing); current Zapmap listing says check Evyve app; not re-checked 2026-12-13 |
 | De Trafford Arms | SK9 7AA | 76p | Evyve | Rapid | Contactless or Evyve app | Zapmap PAYG 75-76p (older listing), max shown; current listing says check Evyve app; not re-checked 2026-12-13 |
 | AG Wilmslow Ltd | SK9 3LF | 79p | Project EV | Slow | Project EV app or RFID | Zapmap 79p |
-| MFG Civic Centre | M22 5RG | 79p | MFG EV Power | Ultra-rapid 150kW | Contactless | MFG EV Power standard rate 79p contactless (59p in MFG app); MFG pricing page |
+| MFG Civic Centre | M22 5RG | 79p | MFG EV Power | Ultra-rapid 150kW | Contactless | Zapmap PAYG 79p; MFG standard rate 79p contactless (59p in MFG app) |
 | Bulls Head Handforth | SK9 3EW | 80p | Evyve | Rapid | Contactless or Evyve app | Zapmap PAYG 80p (older listing); current listing says check Evyve app; not re-checked 2026-12-13 |
-| Massie Street Car Park | SK8 1BW | 84p | Be.EV | Rapid 50kW + 7kW | Contactless or Be.EV app | Be.EV rapid 59-84p, varies by site; max shown. A second Zapmap listing shows a 150kW hub (ultra-rapid up to 91p); not re-checked 2026-12-13 |
-| New Bridge Lane | SK1 2NR | 84p | Be.EV | Rapid 43kW+ | Contactless or Be.EV app | Be.EV rapid 59-84p, varies by site; max shown; not re-checked 2026-12-13 |
-| M&S Handforth | SK9 3PB | 85p | BP Pulse | Ultra-rapid 150kW + rapid | Contactless | bp pulse contactless: 85p 150kW, 79p 50kW rapid (bp pricing page); Zapmap listing out of date |
+| Massie Street Car Park | SK8 1BW | 84p | Be.EV | Rapid 50kW + 7kW | Contactless or Be.EV app | Be.EV rapid 59-84p, varies by site; max shown. A second Zapmap listing shows a 150kW hub (ultra-rapid up to 91p) |
+| New Bridge Lane | SK1 2NR | 84p | Be.EV | Rapid 43kW+ | Contactless or Be.EV app | Be.EV rapid 59-84p, varies by site; max shown |
 | Stanley Green Retail Park | SK8 6PT | 85p | Gridserve | Rapid | Contactless | Zapmap 85p |
+| M&S Handforth | SK9 3PB | 89p | BP Pulse | Ultra-rapid 150kW + rapid | Contactless | bp pulse contactless: 89p 150kW, 85p rapid (bppulse.co.uk pricing page); network.bppulse.co.uk shows 85p/79p |
 | Sainsbury's / South Drive Car Park | SK9 1NW | 89p | Osprey | Rapid 50kW | Contactless | Zapmap PAYG 89p; Osprey's own page says rapid contactless 79p (some sites differ) |
 | Shell Tytherington | SK10 2JP | 89p | Shell Recharge | Rapid | Contactless | Zapmap 89p |
-| The Wilmslow Lodge | SK9 1PA | 91p | Be.EV | Ultra-rapid | Contactless or Be.EV app | Be.EV ultra-rapid 59-91p, varies by site; max shown; not re-checked 2026-12-13 |
+| The Wilmslow Lodge | SK9 1PA | 91p | Be.EV | Ultra-rapid | Contactless or Be.EV app | Be.EV ultra-rapid 59-91p, varies by site; max shown |
 | Co-op Heald Green | SK8 3QD | 92p | InstaVolt | Rapid | Contactless | Zapmap PAYG 92p |
 | McDonald's Stockport | SK1 3SS | 92p | InstaVolt | Rapid 120kW | Contactless | Zapmap PAYG 92p |
 | Best Western Plus Pinewood | SK9 3LF | 99p | Project EV | Fast 7kW | Project EV app or RFID | Zapmap 99p (listing last updated Dec 2024); now listed as Project EV |

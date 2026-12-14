@@ -1,9 +1,8 @@
 # Changelog
 
-## 2026-12-13 (weekly price check)
-- M&S Handforth: 89 -> 85
+## 2026-12-13 (weekly price check; Be.EV, bp and Lidl Hempshaw Lane re-checked 2026-12-14)
 - BizSpace Cheadle Place: 5 -> 44
-- Not re-checked (pricing pages unreachable or no current published price; last price kept): all 14 Be.EV sites (Meadway West Car Park, Woods Lane Car Park, Mellor Road Car Park, Caroline Street, St Petersgate, Churchgate Car Park, Cheadle Royal Business Park, Heaton Lane Multi Storey, Wythenshawe Forum, Simonsway, Greenpark Road, New Bridge Lane, Massie Street Car Park, The Wilmslow Lodge), Tesco Extra Wilmslow Handforth, Pure Offices Brooks Drive, Lidl Hempshaw Lane, Bulls Head Hazel Grove, Brocklehurst Arms, Bulls Head Handforth, De Trafford Arms, Handforth Dean Retail Park.
+- Not re-checked (no current published price found; last price kept): Tesco Extra Wilmslow Handforth, Pure Offices Brooks Drive, Bulls Head Hazel Grove, Brocklehurst Arms, Bulls Head Handforth, De Trafford Arms, Handforth Dean Retail Park.
 
 ## 2026-12-06 (weekly price check)
 - Stanley Green Retail Park: 82 -> 85
