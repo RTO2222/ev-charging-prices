@@ -1,14 +1,14 @@
 # EV charging prices
 
 Pay-as-you-go prices (no membership or subscription) at public EV chargers in a
-fixed local search area, checked weekly.
+fixed local search area, checked daily.
 
-- `prices/latest.csv` – this week's prices, cheapest first
+- `prices/latest.csv` – the latest prices, cheapest first
 - `prices/history/` – one CSV per check, for tracking changes
 - `data/sites.csv` – the master list the tables are built from
 - `update.py` – rebuilds the CSVs and the table below from `data/sites.csv`
 
-**How prices are found.** Each week the site list is checked against Zapmap's public
+**How prices are found.** Every morning at about 07:23 (UK time) a Claude scheduled task checks the site list against Zapmap's public
 site pages and each operator's own price page. Where an operator publishes only a range
 (Be.EV, for example), the top of the range is shown and the notes say so. A blank price
 means the operator doesn't publish one. Always check the charger or app before plugging in.
@@ -76,4 +76,4 @@ _Last checked: 2026-12-13. 56 sites._
 | West Park Macclesfield | SK10 3BJ | not published | GeniePoint | Fast | GeniePoint app / web pay | Price not published for this site; GeniePoint network contactless up to 97p, but Macclesfield Leisure GeniePoint is 55p |
 <!-- TABLE:END -->
 
-See [CHANGELOG.md](CHANGELOG.md) for what changed each week.
+See [CHANGELOG.md](CHANGELOG.md) for what changed each day.

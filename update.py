@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Rebuild the EV charging price tables from data/sites.csv.
 
-data/sites.csv is the master list. Each weekly check updates the prices in it
+data/sites.csv is the master list. Each daily check updates the prices in it
 (and the 'checked' date), then runs this script, which writes:
-  prices/latest.csv            - this week's table, cheapest first
+  prices/latest.csv            - the latest table, cheapest first
   prices/history/YYYY-MM-DD.csv - a dated copy
   README.md                     - the table between the markers
 """
