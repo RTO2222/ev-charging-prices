@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-18 (daily price check)
+- Lidl Wilmslow: 62 -> 74
+- Lidl Hempshaw Lane: 62 -> 74
+- Not re-checked (no current published price found; last price kept): Tesco Extra Wilmslow Handforth; Mereside Multi-Storey, Alderley Park; Pure Offices Brooks Drive; Meadway West Car Park; Woods Lane Car Park; Mellor Road Car Park; Caroline Street; St Petersgate; Churchgate Car Park; Cheadle Royal Business Park; Heaton Lane Multi Storey; Wythenshawe Forum; Simonsway; Greenpark Road; Bulls Head Hazel Grove; Brocklehurst Arms; Bulls Head Handforth; De Trafford Arms; New Bridge Lane; Massie Street Car Park; MFG Civic Centre; M&S Handforth; Sainsbury's / South Drive Car Park; The Wilmslow Lodge; Pool Bank Car Park; BizSpace Cheadle Place; The Alexandra Hospital.
+
 ## 2026-12-13 (weekly price check; Be.EV, bp and Lidl Hempshaw Lane re-checked 2026-12-14)
 - BizSpace Cheadle Place: 5 -> 44
 - Not re-checked (no current published price found; last price kept): Tesco Extra Wilmslow Handforth, Pure Offices Brooks Drive, Bulls Head Hazel Grove, Brocklehurst Arms, Bulls Head Handforth, De Trafford Arms, Handforth Dean Retail Park.
