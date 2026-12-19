@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-19 (daily price check)
+- No price changes.
+- National Trust Alderley Edge: Zapmap now shows "Free to use" but also "charges may apply"; not confirmed elsewhere, so 58p kept.
+- Not re-checked (no current published price found; last price kept): Tesco Extra Wilmslow Handforth; Mereside Multi-Storey, Alderley Park; Pure Offices Brooks Drive; National Trust Alderley Edge; Meadway West Car Park; Woods Lane Car Park; Mellor Road Car Park; Caroline Street; St Petersgate; Churchgate Car Park; Cheadle Royal Business Park; Heaton Lane Multi Storey; Wythenshawe Forum; Simonsway; Greenpark Road; Bulls Head Hazel Grove; Brocklehurst Arms; Bulls Head Handforth; De Trafford Arms; New Bridge Lane; Massie Street Car Park; MFG Civic Centre; Sainsbury's / South Drive Car Park; BizSpace Cheadle Place; The Alexandra Hospital.
+- Not re-checked (no published price; left blank): Hazel Grove Park and Ride; Handforth Dean Retail Park; MIOC, Styal Road; Alderley Park Multi-Storey.
+
 ## 2026-12-18 (daily price check)
 - Lidl Wilmslow: 62 -> 74
 - Lidl Hempshaw Lane: 62 -> 74
