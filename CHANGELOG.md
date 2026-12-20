@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-20 (weekly price check)
+- No price changes.
+- Not re-checked 2026-12-20 (no current published price found or page unreachable; last price kept): Tesco Extra Wilmslow Handforth; Pure Offices Brooks Drive; National Trust Alderley Edge; Bulls Head Hazel Grove; Brocklehurst Arms; Bulls Head Handforth; De Trafford Arms; BizSpace Cheadle Place; The Alexandra Hospital.
+- Be.EV pricing page could not be read in this run; Be.EV sites keep the figures from the earlier 2026-12-20 daily check.
+- M&S Handforth: bppulse.co.uk contactless 89p confirmed; network.bppulse.co.uk not re-checked.
+- No published price (left blank): Hazel Grove Park and Ride; Handforth Dean Retail Park; West Park Macclesfield; SureStore Self Storage Wilmslow; MIOC, Styal Road; Alderley Park Multi-Storey.
+
 ## 2026-12-20 (daily price check)
 - Sainsbury's / South Drive Car Park: 89 -> 79
 - Not re-checked (no current published price found; last price kept): Tesco Extra Wilmslow Handforth; Pure Offices Brooks Drive; National Trust Alderley Edge; Bulls Head Hazel Grove; Brocklehurst Arms; Bulls Head Handforth; De Trafford Arms; M&S Handforth; BizSpace Cheadle Place; The Alexandra Hospital.

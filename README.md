@@ -62,7 +62,7 @@ _Last checked: 2026-12-20. 56 sites._
 | Massie Street Car Park | SK8 1BW | 84p | Be.EV | Rapid 50kW + 7kW | Contactless or Be.EV app | Be.EV rapid 59-84p, varies by site; max shown. A second Zapmap listing shows a 150kW hub (ultra-rapid up to 91p) |
 | New Bridge Lane | SK1 2NR | 84p | Be.EV | Rapid 43kW+ | Contactless or Be.EV app | Be.EV rapid 59-84p, varies by site; max shown |
 | Stanley Green Retail Park | SK8 6PT | 85p | Gridserve | Rapid | Contactless | Zapmap 85p |
-| M&S Handforth | SK9 3PB | 89p | BP Pulse | Ultra-rapid 150kW + rapid | Contactless | bp pulse contactless: 89p 150kW, 85p rapid (bppulse.co.uk pricing page); network.bppulse.co.uk shows 85p/79p; not re-checked since 2026-12-19 |
+| M&S Handforth | SK9 3PB | 89p | BP Pulse | Ultra-rapid 150kW + rapid | Contactless | bp pulse contactless: 89p 150kW, 85p rapid (bppulse.co.uk pricing page); network.bppulse.co.uk last showed 85p/79p, not re-checked 2026-12-20 |
 | Shell Tytherington | SK10 2JP | 89p | Shell Recharge | Rapid | Contactless | Zapmap 89p |
 | The Wilmslow Lodge | SK9 1PA | 91p | Be.EV | Ultra-rapid | Contactless or Be.EV app | Be.EV ultra-rapid 59-91p, varies by site; max shown |
 | Co-op Heald Green | SK8 3QD | 92p | InstaVolt | Rapid | Contactless | Zapmap PAYG 92p |
