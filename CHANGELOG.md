@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-20 (daily price check)
+- Sainsbury's / South Drive Car Park: 89 -> 79
+- Not re-checked (no current published price found; last price kept): Tesco Extra Wilmslow Handforth; Pure Offices Brooks Drive; National Trust Alderley Edge; Bulls Head Hazel Grove; Brocklehurst Arms; Bulls Head Handforth; De Trafford Arms; M&S Handforth; BizSpace Cheadle Place; The Alexandra Hospital.
+- Not re-checked (no published price; left blank): MIOC, Styal Road.
+
 ## 2026-12-19 (daily price check)
 - No price changes.
 - National Trust Alderley Edge: Zapmap now shows "Free to use" but also "charges may apply"; not confirmed elsewhere, so 58p kept.
