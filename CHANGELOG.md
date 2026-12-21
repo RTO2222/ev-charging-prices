@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-21 (daily price check)
+- No price changes.
+- Not re-checked (no current published price found; last price kept): Tesco Extra Wilmslow Handforth; Pure Offices Brooks Drive; National Trust Alderley Edge; Bulls Head Hazel Grove; Brocklehurst Arms; Bulls Head Handforth; De Trafford Arms; BizSpace Cheadle Place; The Alexandra Hospital; Meadway West Car Park; Woods Lane Car Park; Mellor Road Car Park; Caroline Street; St Petersgate; Churchgate Car Park; Cheadle Royal Business Park; Heaton Lane Multi Storey; Wythenshawe Forum; Simonsway; Greenpark Road; New Bridge Lane; Massie Street Car Park.
+- Be.EV: Zapmap's network guide (costs updated December 2026) confirms ultra-rapid 59-91p only; fast and rapid ranges not published there and Zapmap site pages say consult the Be.EV app.
+- Not re-checked (no published price; left blank): Handforth Dean Retail Park (Plugpoint offline).
+
 ## 2026-12-20 (weekly price check)
 - No price changes.
 - Not re-checked 2026-12-20 (no current published price found or page unreachable; last price kept): Tesco Extra Wilmslow Handforth; Pure Offices Brooks Drive; National Trust Alderley Edge; Bulls Head Hazel Grove; Brocklehurst Arms; Bulls Head Handforth; De Trafford Arms; BizSpace Cheadle Place; The Alexandra Hospital.
