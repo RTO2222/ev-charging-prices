@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-22 (daily price check)
+- Bulls Head Hazel Grove: 75 -> 85
+- Brocklehurst Arms: 75 -> 85
+- Bulls Head Handforth: 80 -> 85
+- De Trafford Arms: 76 -> 85
+- Evyve: changes above from Evyve's own pricing page (contactless 85p every day; app 69p weekdays, 48p weekends). Zapmap site pages still say check the Evyve app.
+- Be.EV: Be.EV's own pricing page confirms fast 25-59p, rapid 59-84p, ultra-rapid 59-91p; Be.EV sites re-confirmed at the top of their range.
+- Pure Offices Brooks Drive: Zapmap PAYG 50p confirmed again (new listing).
+- Not re-checked (no current published price found; last price kept): Tesco Extra Wilmslow Handforth; Mereside Multi-Storey, Alderley Park (Zapmap now shows "Free to use" but also "charges may apply"); National Trust Alderley Edge; BizSpace Cheadle Place; The Alexandra Hospital; Best Western Plus Pinewood (Zapmap listing removed).
+- Not re-checked (no published price; left blank): Alderley Park Multi-Storey; Handforth Dean Retail Park; SureStore Self Storage Wilmslow; West Park Macclesfield; Hazel Grove Park and Ride; MIOC, Styal Road.
+
 ## 2026-12-21 (daily price check)
 - No price changes.
 - Not re-checked (no current published price found; last price kept): Tesco Extra Wilmslow Handforth; Pure Offices Brooks Drive; National Trust Alderley Edge; Bulls Head Hazel Grove; Brocklehurst Arms; Bulls Head Handforth; De Trafford Arms; BizSpace Cheadle Place; The Alexandra Hospital; Meadway West Car Park; Woods Lane Car Park; Mellor Road Car Park; Caroline Street; St Petersgate; Churchgate Car Park; Cheadle Royal Business Park; Heaton Lane Multi Storey; Wythenshawe Forum; Simonsway; Greenpark Road; New Bridge Lane; Massie Street Car Park.
